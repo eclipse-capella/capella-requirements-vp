@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2017, 2020 THALES GLOBAL SERVICES.
+ * Copyright (c) 2017, 2026 THALES GLOBAL SERVICES.
  * 
  * This program and the accompanying materials are made available under the
  * terms of the Eclipse Public License 2.0 which is available at
@@ -98,7 +98,7 @@ public class ModelDiffTestCase3 extends BasicTestCase {
     EComparisonImpl comparison = new EComparisonImpl(testFixtureScope, modelToTestScope);
 
     // Since ReqIF elements have different IDs each time they are imported, we should use these match criteria
-    CapellaMatchPolicy custoMatchPolicy = new CapellaMatchPolicy();
+    CapellaMatchPolicy custoMatchPolicy = new CapellaLabelMatchPolicy();
     Collection<MatchCriterionKind> criteria = Arrays.asList(MatchCriterionKind.INTRINSIC_ID, MatchCriterionKind.NAME,
         MatchCriterionKind.EXTRINSIC_ID, MatchCriterionKind.STRUCTURE);
     custoMatchPolicy.setAllUsedCriteria(criteria);
